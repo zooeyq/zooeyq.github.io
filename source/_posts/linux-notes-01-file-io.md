@@ -8,7 +8,8 @@ tags:
   - 文件IO
 categories:
   - 技术笔记
-date: 2026-12-13 00:00:00
+date: "2026-12-13T12:00:00+08:00"
+permalink: 2026/12/13/linux-notes-01-file-io/
 ---
 
 
